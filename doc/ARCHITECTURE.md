@@ -16,10 +16,11 @@ and PNG charts into that directory once a day. This application parses them,
 decides how they are presented, and renders HTML on the server. It computes no
 indicator, trains no model, fetches no price, stores nothing and writes no file.
 
-The provider is the pipeline's business and not this one's. Nothing here holds
-an API key, names an API endpoint or imports an HTTP client, so a page view
-cannot reach a data provider by any path. What the provider's delay means for
-what is displayed does reach here, and is handled in one place: `data.py` reads
+The data pipeline is responsible for communicating with the data provider.
+This application neither stores the provider's API key nor refers to its API
+endpoint, and it imports no HTTP client. Viewing a page cannot contact the
+data provider. The application does, however, display the age of the data.
+For this purpose, `data.py` reads
 `data_source.txt`, `main.py` puts it in the context of every page, and
 `base.html` shows the source and the last trading day so that delayed figures
 are never read as live ones.

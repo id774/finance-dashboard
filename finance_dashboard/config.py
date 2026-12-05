@@ -23,8 +23,8 @@
 #  or its SHA-256 digest are configured. Without them the dashboard is
 #  served to anyone who can reach it, which is the behaviour the previous
 #  Sinatra version had when no configuration file existed. Comparisons go
-#  through hmac.compare_digest rather than ==, so a wrong password costs
-#  the same time as a right one.
+#  through hmac.compare_digest rather than == to avoid timing differences
+#  that depend on password content.
 #
 #  Nothing here reads a data file or reaches the network. A missing or empty
 #  YAML file is not an error. A syntactically valid file whose top level or
