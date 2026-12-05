@@ -40,7 +40,8 @@ Fetching market data is the pipeline's responsibility and stays there. A test
 asserts that no module here names the endpoint, the credential or an HTTP
 client.
 
-The application starts and serves without the pipeline installed. When pointed
+The application can run and display pages without the data pipeline installed.
+When pointed
 at an empty directory, it renders empty tables. See [Data Files](#3-data-files)
 and [`doc/DATA_CONTRACT.md`](doc/DATA_CONTRACT.md).
 
