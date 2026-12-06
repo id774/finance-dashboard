@@ -32,7 +32,7 @@
 #    why it exists: the data source publishes in arrears, so the newest
 #    figure on any page is weeks old, and a dashboard that showed it
 #    without saying so would read as live market information. What is
-#    absent from the file is left absent on the page; nothing here
+#    absent from the file is left absent on the page. Nothing here
 #    substitutes today's date for a last trading day it was not given.
 #
 #  Every read goes through a cache keyed by path and stamped with the
