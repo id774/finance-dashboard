@@ -14,7 +14,7 @@
 #  The dashboard provides a read-only view of a directory for its owner.
 #  The data pipeline
 #  fetches prices from the J-Quants
-#  API and writes CSV files and PNG charts there once a day; this
+#  API and writes CSV files and PNG charts there once a day. This
 #  application parses them through data.py, decides their presentation
 #  through indicators.py, links.py and formatting.py, and renders Jinja2
 #  templates on the server. It computes no indicator, fetches no price,
@@ -23,8 +23,8 @@
 #  than failing.
 #
 #  It never reaches the data provider. No API key is read here, no
-#  endpoint named, no HTTP client imported; a page view cannot make an
-#  outbound request. What does reach here is the consequence of the
+#  endpoint is named and no HTTP client is imported. A page view cannot make
+#  an outbound request. What does reach here is the consequence of the
 #  provider's delay: render() puts the contents of data_source.txt into
 #  every page's context, and base.html shows the source and the last
 #  trading day so that figures published weeks in arrears are not read as
