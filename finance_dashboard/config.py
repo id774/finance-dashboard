@@ -31,9 +31,9 @@
 #  a non-null named section has an incompatible structure stops startup.
 #  Authentication credentials and the session secret are required to be
 #  strings only when their YAML values are actually selected after
-#  environment precedence. Unknown keys, omitted or null optional values,
-#  digest syntax, and data-directory existence are not made strict merely
-#  for validation.
+#  environment precedence. Validation does not impose stricter requirements
+#  on unknown keys, omitted or null optional values, digest syntax or the
+#  existence of the data directory.
 #
 #  Author: id774 (More info: https://id774.net)
 #  Source Code: https://github.com/id774/finance-dashboard
