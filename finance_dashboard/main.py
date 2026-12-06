@@ -11,8 +11,8 @@
 #  directory, installs middleware or parses a command line, and it is
 #  where a Settings is resolved once and handed to everything below.
 #
-#  What the dashboard is, is a read only view of a directory, meant for
-#  the person who owns it. The data pipeline
+#  The dashboard provides a read-only view of a directory for its owner.
+#  The data pipeline
 #  fetches prices from the J-Quants
 #  API and writes CSV files and PNG charts there once a day; this
 #  application parses them through data.py, decides their presentation

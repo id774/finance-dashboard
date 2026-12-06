@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 
 ########################################################################
-# finance_dashboard/data.py: File loaders of Finance Dashboard
+# finance_dashboard/data.py: File loaders for Finance Dashboard
 #
 #  Description:
 #  Read the files the data pipeline writes into the data directory and

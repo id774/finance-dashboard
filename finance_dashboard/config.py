@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 
 ########################################################################
-# finance_dashboard/config.py: Settings loader of Finance Dashboard
+# finance_dashboard/config.py: Settings loader for Finance Dashboard
 #
 #  Description:
 #  Resolve every runtime setting of the dashboard in one place: which
