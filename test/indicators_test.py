@@ -22,11 +22,11 @@
 #  Test Cases:
 #    - Emphasize overbought and oversold values of a band rule
 #    - Emphasize positive and negative values of a threshold rule
-#    - Emphasize only values above a single sided threshold
+#    - Emphasize only values above a single-sided threshold
 #    - Compare the MACD signal with the MACD column of the same row
 #    - Format integer columns with thousands separators
 #    - Format decimal columns with two digits
-#    - Treat empty and non numeric fields as zero
+#    - Treat empty and non-numeric fields as zero
 #
 #  Version History:
 #  v1.0 2026-07-25

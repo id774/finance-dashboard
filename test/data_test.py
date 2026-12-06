@@ -5,7 +5,7 @@
 # data_test.py: Unit tests for finance_dashboard.data
 #
 #  Description:
-#  Validate the CSV loaders, the modification based cache, the code
+#  Validate the CSV loaders, the modification-based cache, the code
 #  validation used to build file names, and the column split helper of
 #  the index page.
 #
