@@ -83,9 +83,9 @@ and [`doc/DATA_CONTRACT.md`](doc/DATA_CONTRACT.md).
 
 ## 1. Purpose and Scope
 
-This is software for looking at your own investment analysis. It is written for
-one reader — the person who runs the pipeline that fills its data directory —
-and everything about it assumes that reader.
+This is software for looking at your own investment analysis. The entire
+application is designed for one person: the person who runs the pipeline that
+fills its data directory.
 
 These are design premises, not preferences, and the code and the tests are arranged around them:
 
