@@ -273,11 +273,11 @@ information, and whether directly affected documentation remains correct.
 
 A change is judged by whether it:
 
-- keeps every invariant in 1.2;
+- keeps every invariant in 1.2
 - leaves the data contract intact, or changes it deliberately, on both sides, in
-  the same commit;
-- keeps the URL layout, or has a reason worth a broken bookmark;
-- carries its documentation in the same commit;
+  the same commit
+- keeps the URL layout, or has a reason worth a broken bookmark
+- carries its documentation in the same commit
 - passes `pytest` and `ruff check .`
 
 #### 1.9.1 Pull Request Scope and History
