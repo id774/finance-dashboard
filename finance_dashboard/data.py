@@ -6,9 +6,9 @@
 #
 #  Description:
 #  Read the files the data pipeline writes into the data directory and
-#  expose them as lists of dictionaries the templates can render. This
-#  module is the whole of this application's read side: nothing else opens
-#  a generated file, and nothing anywhere writes one.
+#  expose them as lists of dictionaries the templates can render. This is
+#  the only module in the application that opens generated data files. No
+#  part of the application writes those files.
 #
 #  It is therefore where the input contract
 #  is implemented, and doc/DATA_CONTRACT.md
@@ -24,8 +24,8 @@
 #    tuples are the contract, and the producer must match them.
 #  - ti_CODE.csv, comma separated with a named header row, read by name
 #    through csv.DictReader after each header cell is lowercased and
-#    reduced to [0-9a-z_] by _normalize(). Only this shape survives a
-#    reordering.
+#    reduced to [0-9a-z_] by _normalize(). Only this format handles reordered
+#    columns correctly.
 #  - data_source.txt, tab separated key and value, one pair per line.
 #    It names the provider the figures came from, the day the pipeline
 #    ran, and the last trading day the data covers. The last of those is
@@ -48,9 +48,9 @@
 #  file that has not been generated yet, or a stock without history, is an
 #  ordinary state and renders as an empty table rather than a 500.
 #
-#  A stock code reaches this module from the URL. is_valid_code() holds it
-#  to [0-9A-Za-z_.-] before it is ever formatted into a file name, so that
-#  no request can walk out of the data directory.
+#  This module receives stock codes from URLs. is_valid_code() restricts
+#  each code to [0-9A-Za-z_.-] before it is used in a file name, so that a
+#  request cannot access files outside the data directory via the stock code.
 #
 #  Author: id774 (More info: https://id774.net)
 #  Source Code: https://github.com/id774/finance-dashboard
