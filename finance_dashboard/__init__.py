@@ -19,7 +19,7 @@
 #
 #  The version is the release number of the whole repository, which
 #  doc/VERSIONS records. It is not the version history of any single
-#  module; those live in the header of the module concerned.
+#  module. Those live in the header of the module concerned.
 #
 #  Author: id774 (More info: https://id774.net)
 #  Source Code: https://github.com/id774/finance-dashboard
