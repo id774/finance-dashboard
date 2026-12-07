@@ -20,7 +20,7 @@
 #  file.
 #
 #  All of it is invented. No real holding, price or portfolio appears
-#  here; the stock codes and names are well known issuers used as
+#  here. The stock codes and names are well known issuers used as
 #  sample data, and every figure beside them was made up. Nothing in
 #  this repository was obtained from the market data API that produces
 #  the real files, and nothing from it may be added here.

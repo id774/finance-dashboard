@@ -24,19 +24,19 @@
 #  interprets: "up" for the overbought or positive range, "down" for the
 #  opposite, "mid" for the neutral band of a stochastic style indicator,
 #  and "" for no emphasis. band(), threshold(), above_only() and
-#  below_reference() build the four shapes of rule the tables need; the
+#  below_reference() build the four shapes of rule the tables need. The
 #  thresholds are the ones the previous Sinatra implementation used.
 #
 #  The column keys are the normalized header cells of ti_CODE.csv, which
 #  data.py produces by lowercasing each header and reducing it to
 #  [0-9a-z_]. A missing numeric indicator key is passed through the
 #  existing formatting tolerance and renders as zero rather than failing.
-#  That is the same rule used for an empty or non-numeric field; this
+#  That is the same rule used for an empty or non-numeric field. This
 #  module does not invent a separate blank representation for an absent
 #  numeric column.
 #
 #  This module computes no indicator. The values are calculated by the
-#  data pipeline and read from disk; what is decided here is only how
+#  data pipeline and read from disk. What is decided here is only how
 #  they are presented. The links here point at third-party explanations of
 #  each indicator. Stock-specific and shared reference links are defined
 #  separately in links.py and coexist with these links on stock pages.

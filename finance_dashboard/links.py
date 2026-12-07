@@ -7,7 +7,7 @@
 #  Description:
 #  Hold the outbound links the pages offer, as data rather than as markup
 #  repeated in a template. The dashboard renders what the data pipeline
-#  computed; these links are how a reader gets from a code on a page to
+#  computed. These links are how a reader gets from a code on a page to
 #  the places that carry what the pipeline does not -- company results,
 #  ratings, shareholder perks, short interest, a broker, a market index.
 #
@@ -28,7 +28,7 @@
 #  leave a caption naming a site the reader then has to recognize.
 #
 #  Nothing here is fetched, checked or proxied. These are hrefs the
-#  templates print; this application makes no outbound request of its own,
+#  templates print. This application makes no outbound request of its own,
 #  and a dead link is a dead link on the page rather than a failure of a
 #  page view. The list is maintained by hand as sites come and go.
 #

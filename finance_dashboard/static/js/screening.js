@@ -1,6 +1,6 @@
 // Render the RSI14 screening table with sorting, search, and pagination.
 //
-// This is the whole of the JavaScript this repository writes; gridjs.umd.js
+// This is the whole of the JavaScript this repository writes. The gridjs.umd.js file
 // beside it is a third-party bundle. Nothing here fetches anything: the rows
 // are read out of the JSON script element index.html already emitted, so the
 // table is built from markup that was delivered with the page and this

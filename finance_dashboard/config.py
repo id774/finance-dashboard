@@ -14,7 +14,7 @@
 #  Settings come from environment variables first and from an optional
 #  YAML file second, so that a credential can be supplied to the systemd
 #  unit without being written into a file in the deployment directory.
-#  This is the only module that reads os.environ; main.py resolves a
+#  This is the only module that reads os.environ. The main.py module resolves a
 #  Settings once at startup and passes it down, which is what lets a test
 #  build an application against a temporary directory without touching
 #  the environment of the process.
@@ -62,7 +62,7 @@
 #      Key signing the session cookie that carries the recently viewed
 #      codes. YAML key session.secret_key. A temporary key is generated
 #      and a warning logged when unset, which logs every viewer out on a
-#      restart; set it in any deployment that outlives one process.
+#      restart. Set it in any deployment that outlives one process.
 #  - SESSION_MAX_AGE
 #      Lifetime of that cookie in seconds. Defaults to 1209600, two weeks.
 #  - ROOT_PATH
