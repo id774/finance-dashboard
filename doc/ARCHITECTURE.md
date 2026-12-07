@@ -126,7 +126,7 @@ and summary files used by the index instead of a single stock indicator file.
 | `/stock/{code}/short` | `stock.html` | `short_CODE.png`, last 14 series rows |
 | `/stock/{code}/long` | `stock.html` | `long_CODE.png`, last 14 series rows |
 | `/stock/{code}/detail` | `detail.html` | the whole series, newest first |
-| `/stock/{code}/none` | `none.html` | nothing; the placeholder |
+| `/stock/{code}/none` | `none.html` | no data, only the placeholder |
 
 The standard, short, and long chart views differ only in which image they name. They share a
 template, a column set and a handler, because the difference between them
