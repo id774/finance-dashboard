@@ -39,7 +39,7 @@ v1.0.1 (2026-08-26)
 - Name the J-Quants API Free plan as the data's origin, state plainly that figures
   are delayed, and distinguish this code's licence from the data's terms.
 - Read data_source.txt, now written by finance, and show the source, generation
-  date and last trading day on every page; an absent value renders as unknown.
+  date and last trading day on every page. An absent value renders as unknown.
 - Remove the ref_index.csv link from the index page, which the pipeline never
   produced and whose reference indices are no longer available to it.
 - Assert that no module here names an API endpoint, an API key or an HTTP client,
@@ -52,7 +52,7 @@ v1.0 (2026-07-25)
 - Rewrite the dashboard in Python with FastAPI and Jinja2, replacing the Sinatra
   application, and keep the URL layout so that existing bookmarks work.
 - Remove the bundled jQuery, Bootstrap, DataTables, Ruby runtime, Gemfile and
-  Rakefile; Pico.css and Grid.js replace them with no build step or Node.js.
+  Rakefile. Pico.css and Grid.js replace them with no build step or Node.js.
 - Read settings from FINANCE_DASHBOARD_ environment variables first and config.yml
   second, replacing .config.yml.
 - Enable Basic authentication only when a user name and a password or its SHA-256
@@ -71,7 +71,7 @@ v1.0 (2026-07-25)
 Before v1.0
 -----------
 - No release tag or version file exists before v1.0, so no earlier version is
-  recorded here; the Sinatra era survives only as a numbered commit series.
+  recorded here. The Sinatra era survives only as a numbered commit series.
 
 Version History Guidelines
 ==========================
