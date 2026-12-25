@@ -1,8 +1,8 @@
 finance-dashboard Repository Version History
 ============================================
 
-v1.0.3 (Release Date: TBD)
---------------------------
+v1.0.3 (2026-12-25)
+-------------------
 - Run Python compatibility tests on Ubuntu 24.04.
 - Improve English in documentation and source comments,
   and clarify repository maintenance policies.
